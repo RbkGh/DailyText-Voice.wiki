@@ -12,10 +12,12 @@ __DailyText-Voice app simply crawls the jw.org website for daily text string and
 
 ***This is why I wrote this simple app.It is most useful to me because I am able to read the daily text anytime without opening the JW library app.In the process,it became obvious some of my fellow christian brothers and sisters were facing similar problems.One brother actually plays this through his phone to his home audio system to the hearing of his family.Now that's some of the reasons I keep getting the app better.***
 
+_Below is some screenshots as at February 3rd,2017_
 ***
-![Home](https://www.dropbox.com/s/48jgia6k43f7fof/DailyText-VoiceHome.png?dl=0)
+https://github.com/RbkGh/FormHelper/raw/master/descriptionalImages/droidformHelperGIF.gif
+![Home](https://github.com/RbkGh/DailyText-Voice/raw/master/descriptivedata/DailyText-VoiceHome.png)
 
-![NotificationMenu](https://www.dropbox.com/s/vg3eazeaei4mzcd/DailyTextVoiceNotificationMenu.png?dl=0)
+![NotificationMenu](https://github.com/RbkGh/DailyText-Voice/raw/master/descriptivedata/DailyTextVoiceNotificationMenu.png)
 
-![AppReadingNotificationToast](https://www.dropbox.com/s/ixlurclazgfz0qp/DailyTextVoiceSpeaking.png?dl=0)
+![AppReadingNotificationToast](https://github.com/RbkGh/DailyText-Voice/raw/master/descriptivedata/DailyTextVoiceSpeaking.png)
 ***
